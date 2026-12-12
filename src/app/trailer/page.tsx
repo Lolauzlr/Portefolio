@@ -28,6 +28,7 @@ const logoOf = (card: object) => {
 
 // Upload dates of the YouTube videos, used for the VideoObject structured data.
 const uploadDates: Record<string, string> = {
+  "OSNReUs7-1I": "2026-12-12",
   OLEZv_Qyb6Q: "2026-08-25",
   eT8QvyGSyYU: "2026-10-14",
   ZPQFsx9XXoM: "2026-06-11",
@@ -204,6 +205,27 @@ export default function TrailerPage() {
         { src: "/images/ISS/ISS_Warzone_03.webp", tag: "SCENE 04", description: "Screenshot from the trailer • Captured in game" },
         { src: "/images/ISS/ISS_Weapon02.webp", tag: "SCENE 05", description: "Screenshot from the trailer • Captured in game" },
       ] },
+    { videoId: "OLEZv_Qyb6Q", logo: "/images/logo-svg/gamescom-wordmark.be3b22f1.svg", logoAlt: "gamescom", title: "Elta : Defy All Gods • Reveal Trailer", description: "Gamescom 2026 • Unreal • Camera animation • Real-time combat VFX • Cinematic lighting",
+      screenshotCategory: "GAMESCOM 2026 • REVEAL TRAILER", screenshotTitle: "Elta: Defy All Gods",
+      screenshotRole: "Cinematic artist in charge of the Reveal Trailer of Elta: Defy All Gods",
+      screenshotResponsibilities: "Camera animation, real-time combat VFX, cinematic lighting, animation polish",
+      screenshotCredits: [
+        { label: "Developer", value: "Afterburner Studios" },
+        { label: "Publisher", value: "Focus Entertainment" },
+        { label: "Cinematic artist team credits", value: "Gaël Verbitzky, Michael Leroy" },
+      ],
+      screenshots: [
+        { src: "/images/Elta/Elta-2026-001.webp", tag: "SCENE 01", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
+        { src: "/images/Elta/Elta-2026-002.webp", tag: "SCENE 02", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
+        { src: "/images/Elta/Elta-2026-003.webp", tag: "SCENE 03", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
+        { src: "/images/Elta/Elta-2026-004.webp", tag: "SCENE 04", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
+        { src: "/images/Elta/Elta-2026-005.webp", tag: "SCENE 05", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
+        { src: "/images/Elta/Elta-2026-006.webp", tag: "SCENE 06", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
+        { src: "/images/Elta/Elta-2026-007.webp", tag: "SCENE 07", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
+        { src: "/images/Elta/Elta-2026-008.webp", tag: "SCENE 08", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
+        { src: "/images/Elta/Elta-2026-009.webp", tag: "SCENE 09", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
+        { src: "/images/Elta/Elta-2026-010.webp", tag: "SCENE 10", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
+      ] },
     { videoId: "ZPQFsx9XXoM", title: "RESONANCE : A PLAGUE TALE LEGACY • GAMEPLAY", description: "2026 • In-game video capture • Video editing • Sound editing",
       screenshotCategory: "2026 • Long Gameplay Trailer", screenshotTitle: "RESONANCE : A PLAGUE TALE LEGACY",
       screenshotRole: "Cinematic artist in charge of the Long Gameplay Trailer of Resonance: A Plague Tale Legacy",
@@ -219,6 +241,9 @@ export default function TrailerPage() {
         { src: "/images/plague-tale-gameplay-2026/RESONNANCE_GAMEPLAY_OVERVIEW_004.webp", tag: "SCENE 04", description: "Screenshot from the trailer • Created in game with camera tools" },
         { src: "/images/plague-tale-gameplay-2026/RESONNANCE_GAMEPLAY_OVERVIEW_005.webp", tag: "SCENE 05", description: "Screenshot from the trailer • Created in game with camera tools" },
       ] },
+  ];
+
+  const watchCards = [
     { videoId: "ewZufHtEl68", title: "YERBA BUENA • GAMEPLAY", description: "2026 • In-game video capture • Unity set-up & camera animation • Video editing • Sound editing",
       screenshotCategory: "2026 • Gameplay Overview Trailer", screenshotTitle: "YERBA BUENA",
       screenshotRole: "Cinematic artist in charge of the Overview Trailer of Yerba Buena",
@@ -235,9 +260,6 @@ export default function TrailerPage() {
         { src: "/images/yerba-buena-gameplay-2026/J.webp", tag: "SCENE 04", description: "Screenshot from the trailer • Captured in game" },
         { src: "/images/yerba-buena-gameplay-2026/K.webp", tag: "SCENE 05", description: "Screenshot from the trailer • Fully created in Unity" },
       ] },
-  ];
-
-  const watchCards = [
     { videoId: "cZgim-KYkZQ", title: "YERBA BUENA • REVEAL TRAILER", description: "2026 • In-game video capture • Unity set-up & camera animation • Video editing • Sound editing",
       screenshotCategory: "2026 · REVEAL TRAILER", screenshotTitle: "YERBA BUENA",
       screenshotRole: "Cinematic artist in charge of the Reveal Trailer of Yerba Buena",
@@ -412,33 +434,28 @@ export default function TrailerPage() {
   ];
 
   const heroScreenshots = {
-    category: "GAMESCOM 2026 • REVEAL TRAILER",
-    title: "Elta: Defy All Gods",
-    role: "Cinematic artist in charge of the Reveal Trailer of Elta: Defy All Gods",
-    responsibilities: "Camera animation, real-time combat VFX, cinematic lighting, animation polish",
-    logo: { src: "/images/logo-svg/gamescom-wordmark.be3b22f1.svg", alt: "gamescom" },
+    category: "The Game Awards 2026 • REVEAL TRAILER",
+    title: "The Fall of Sil Myrrha",
+    role: "Cinematic artist in charge of the Reveal Trailer of The Fall of Sil Myrrha for the Game Awards 2026",
+    responsibilities: "In-game Video Capture / Camera set up & Animation in Unity",
+    logo: { src: "/images/logo-svg/The_Game_Awards_Logo_2023.svg", alt: "The Game Awards" },
     credits: [
-      { label: "Developer", value: "Afterburner Studios" },
+      { label: "Developer", value: "Rundisc" },
       { label: "Publisher", value: "Focus Entertainment" },
-      { label: "Cinematic artist team credits", value: "Gaël Verbitzky, Michael Leroy" },
+      { label: "Cinematic artists credits", value: "Emmanuel Bahu-Leyser, Clarisse Bresson-Cedrone" },
     ],
     screenshots: [
-      { src: "/images/Elta/Elta-2026-001.webp", tag: "SCENE 01", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
-      { src: "/images/Elta/Elta-2026-002.webp", tag: "SCENE 02", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
-      { src: "/images/Elta/Elta-2026-003.webp", tag: "SCENE 03", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
-      { src: "/images/Elta/Elta-2026-004.webp", tag: "SCENE 04", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
-      { src: "/images/Elta/Elta-2026-005.webp", tag: "SCENE 05", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
-      { src: "/images/Elta/Elta-2026-006.webp", tag: "SCENE 06", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
-      { src: "/images/Elta/Elta-2026-007.webp", tag: "SCENE 07", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
-      { src: "/images/Elta/Elta-2026-008.webp", tag: "SCENE 08", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
-      { src: "/images/Elta/Elta-2026-009.webp", tag: "SCENE 09", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
-      { src: "/images/Elta/Elta-2026-010.webp", tag: "SCENE 10", description: "Screenshot from the trailer • Fully created in Unreal Engine 5" },
+      { src: "/images/TheFallOfSilMyrrha/TheFallOfSilMyrrha-thumbnail.webp", tag: "SCENE 01", description: "Screenshot from the trailer • Created in Unity" },
+      { src: "/images/TheFallOfSilMyrrha/aetani-on-boat-looks-far-away.webp", tag: "SCENE 02", description: "Screenshot from the trailer • Camera set up & Lighting polish in Unity" },
+      { src: "/images/TheFallOfSilMyrrha/aetani-runs-in-the-city.webp", tag: "SCENE 03", description: "Screenshot from the trailer • Created in Unity" },
+      { src: "/images/TheFallOfSilMyrrha/boat-is-heading-into-dock.webp", tag: "SCENE 04", description: "Screenshot from the trailer • Created in Unity" },
+      { src: "/images/TheFallOfSilMyrrha/close-up-of-the-boat.webp", tag: "SCENE 05", description: "Screenshot from the trailer • Camera set up & Lighting polish in Unity" },
     ],
   };
 
   const screenshotTrailers = [
     {
-      label: "Elta : Defy All Gods • Reveal Trailer",
+      label: "The Fall of Sil Myrrha • Reveal Trailer • The Game Awards 2026",
       screenshots: heroScreenshots.screenshots,
       open: () =>
         openScreenshots(heroScreenshots.category, heroScreenshots.title, heroScreenshots.screenshots, {
@@ -480,8 +497,8 @@ export default function TrailerPage() {
 
   const videoSchema = [
     {
-      videoId: "OLEZv_Qyb6Q",
-      title: "ELTA: DEFY ALL GODS • REVEAL TRAILER",
+      videoId: "OSNReUs7-1I",
+      title: "THE FALL OF SIL MYRRHA • REVEAL TRAILER • THE GAME AWARDS 2026",
       screenshotRole: heroScreenshots.role,
       screenshotResponsibilities: heroScreenshots.responsibilities,
     },
@@ -533,7 +550,7 @@ export default function TrailerPage() {
         <button type="button"
           className="absolute inset-0 w-full h-full z-10 cursor-pointer group focus-visible:outline-offset-[-4px]"
           // flushSync: the modal (and its video) must start inside the tap, see VideoModal.
-          onClick={() => flushSync(() => setVideoModal({ videoId: "OLEZv_Qyb6Q", title: "ELTA: DEFY ALL GODS • REVEAL TRAILER", fullWidth: true, local: { av1: "/videos/hero-trailer-desktop-av1.mp4", h264: "/videos/hero-trailer-desktop.mp4", poster: "/videos/hero-trailer-desktop-poster.jpg" } }))}
+          onClick={() => flushSync(() => setVideoModal({ videoId: "OSNReUs7-1I", title: "THE FALL OF SIL MYRRHA • REVEAL TRAILER • THE GAME AWARDS 2026", fullWidth: true }))}
           aria-label="Open the video"
         />
 
@@ -565,7 +582,7 @@ export default function TrailerPage() {
         )}
 
         {/* YouTube logo: the full video opens from a click on the hero */}
-        <YoutubeLogoLink videoId="OLEZv_Qyb6Q" className="z-30 right-[88px] bottom-[3px] md:right-[62px] md:bottom-[24px]" />
+        <YoutubeLogoLink videoId="OSNReUs7-1I" className="z-30 right-[88px] bottom-[3px] md:right-[62px] md:bottom-[24px]" />
 
         {/* Mobile: small pause / play button next to the sound button (the hover-only
             pause button doesn't exist on touch screens) */}
@@ -659,11 +676,11 @@ export default function TrailerPage() {
               </button>
             </div>
             <h1 className="font-[family-name:var(--font-heading)] text-[28px] md:text-[72px] leading-none tracking-[4px] md:tracking-[6.4px] uppercase w-full">
-              Elta: Defy All Gods
+              The Fall of Sil Myrrha
             </h1>
 
             <div className="flex flex-wrap gap-3">
-              {["Gamescom 2026", "Unreal", "3D animation", "Action cinematic"].map((tag) => (
+              {["The Game Awards 2026", "Unity", "Camera animation", "Reveal trailer"].map((tag) => (
                 <span
                   key={tag}
                   className="font-[family-name:var(--font-body)] text-[14px] md:text-[20px] tracking-[1.6px] border border-white rounded-full px-3 py-1"

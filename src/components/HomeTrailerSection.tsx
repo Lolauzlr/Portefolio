@@ -32,6 +32,22 @@ const logoOf = (card: object) => {
 };
 
 const trailerCards = [
+  { videoId: "OSNReUs7-1I", logo: "/images/logo-svg/The_Game_Awards_Logo_2023.svg", logoAlt: "The Game Awards", title: "The Fall of Sil Myrrha • Reveal Trailer • The Game Awards 2026", description: "The Game Awards 2026 • In-game video capture • Camera set up & animation in Unity",
+    screenshotCategory: "The Game Awards 2026 • REVEAL TRAILER", screenshotTitle: "The Fall of Sil Myrrha",
+    screenshotRole: "Cinematic artist in charge of the Reveal Trailer of The Fall of Sil Myrrha for the Game Awards 2026",
+    screenshotResponsibilities: "In-game Video Capture / Camera set up & Animation in Unity",
+    screenshotCredits: [
+      { label: "Developer", value: "Rundisc" },
+      { label: "Publisher", value: "Focus Entertainment" },
+      { label: "Cinematic artists credits", value: "Emmanuel Bahu-Leyser, Clarisse Bresson-Cedrone" },
+    ],
+    screenshots: [
+      { src: "/images/TheFallOfSilMyrrha/TheFallOfSilMyrrha-thumbnail.webp", tag: "SCENE 01", description: "Screenshot from the trailer • Created in Unity" },
+      { src: "/images/TheFallOfSilMyrrha/aetani-on-boat-looks-far-away.webp", tag: "SCENE 02", description: "Screenshot from the trailer • Camera set up & Lighting polish in Unity" },
+      { src: "/images/TheFallOfSilMyrrha/aetani-runs-in-the-city.webp", tag: "SCENE 03", description: "Screenshot from the trailer • Created in Unity" },
+      { src: "/images/TheFallOfSilMyrrha/boat-is-heading-into-dock.webp", tag: "SCENE 04", description: "Screenshot from the trailer • Created in Unity" },
+      { src: "/images/TheFallOfSilMyrrha/close-up-of-the-boat.webp", tag: "SCENE 05", description: "Screenshot from the trailer • Camera set up & Lighting polish in Unity" },
+    ] },
   { videoId: "eT8QvyGSyYU", title: "Insurgency Sandstorm : Operation Echoes Launch Trailer", description: "2026 • In-game video capture • Video editing • Sound editing",
     screenshotCategory: "2026 · LAUNCH TRAILER", screenshotTitle: "Insurgency Sandstorm : Operation Echoes",
     screenshotRole: "Cinematic artist in charge of the Launch Trailer of Insurgency Sandstorm : Operation Echoes",
@@ -115,42 +131,6 @@ const trailerCards = [
       { src: "/images/yerba-buena-reveal-2026/yerba-reveal-4.webp", tag: "SCENE 04", description: "Screenshot from the trailer • Fully created in Unity" },
       { src: "/images/yerba-buena-reveal-2026/yerba-reveal-5.webp", tag: "SCENE 05", description: "Screenshot from the trailer • Camera & Lighting Setup in Unity" },
       { src: "/images/yerba-buena-reveal-2026/yerba-reveal-6.webp", tag: "SCENE 06", description: "Screenshot from the trailer • Captured in game" },
-    ] },
-  { videoId: "QwxFR1g7Uy4", title: "John Carpenter's Toxic Commando • Gameplay Overview Trailer", description: "2026 • In-game video capture • Video editing • Sound editing",
-    screenshotCategory: "2026 · GAMEPLAY OVERVIEW", screenshotTitle: "JOHN CARPENTER'S TOXIC COMMANDO",
-    screenshotRole: "Cinematic artist in charge of the Gameplay Overview Trailer of John Carpenter's Toxic Commando",
-    screenshotResponsibilities: "In-game Video Capture / Video Editing / Sound Editing",
-    screenshotCredits: [
-      { label: "Developer", value: "Saber Interactive" },
-      { label: "Publisher", value: "Focus Entertainment" },
-      { label: "Cinematic artists credits", value: "Emmanuel Bahu-Leyser, Clarisse Bresson-Cedrone" },
-      { label: "Additional Cinematic artist", value: "Perrine Soulas" },
-    ],
-    screenshots: [
-      { src: "/images/toxic-commando-gameplay-2026/TOXIC_COMMANDO_GAMEPLAY_OVERVIEW_001.webp", tag: "SCENE 01", description: "In game cinematic" },
-      { src: "/images/toxic-commando-gameplay-2026/TOXIC_COMMANDO_GAMEPLAY_OVERVIEW_002.webp", tag: "SCENE 02", description: "Screenshot from the trailer • Captured in game" },
-      { src: "/images/toxic-commando-gameplay-2026/TOXIC_COMMANDO_GAMEPLAY_OVERVIEW_003.webp", tag: "SCENE 03", description: "Screenshot from the trailer • Captured in game" },
-      { src: "/images/toxic-commando-gameplay-2026/TOXIC_COMMANDO_GAMEPLAY_OVERVIEW_004.webp", tag: "SCENE 04", description: "Screenshot from the trailer • Captured in game" },
-      { src: "/images/toxic-commando-gameplay-2026/TOXIC_COMMANDO_GAMEPLAY_OVERVIEW_005.webp", tag: "SCENE 05", description: "Screenshot from the trailer • Captured in game" },
-      { src: "/images/toxic-commando-gameplay-2026/TOXIC_COMMANDO_GAMEPLAY_OVERVIEW_006.webp", tag: "SCENE 06", description: "Screenshot from the trailer • Captured in game" },
-      { src: "/images/toxic-commando-gameplay-2026/TOXIC_COMMANDO_GAMEPLAY_OVERVIEW_007.webp", tag: "SCENE 07", description: "Screenshot from the trailer • Captured in game" },
-      { src: "/images/toxic-commando-gameplay-2026/TOXIC_COMMANDO_GAMEPLAY_OVERVIEW_008.webp", tag: "SCENE 08", description: "Screenshot from the trailer • Captured in game" },
-    ] },
-  { videoId: "CxtlJ06u_lc", title: "Space Marine 2 • Year 2 Trailer", description: "2025 • In-game video capture • Video editing • Sound editing",
-    screenshotCategory: "2025 · YEAR 2 TRAILER", screenshotTitle: "SPACE MARINE 2",
-    screenshotRole: "Cinematic artist in charge of the Space Marine 2 Year 2 Trailer",
-    screenshotResponsibilities: "In-game Video Capture / Video Editing / Sound Editing",
-    screenshotCredits: [
-      { label: "Developer", value: "Saber Interactive" },
-      { label: "Publisher", value: "Focus Entertainment" },
-    ],
-    screenshots: [
-      { src: "/images/space-marine-year2-2025/SPACE_MARINE_YEAR2_001.webp", tag: "SCENE 01", description: "Screenshot from the trailer • Captured in game" },
-      { src: "/images/space-marine-year2-2025/SPACE_MARINE_YEAR2_002.webp", tag: "SCENE 02", description: "Screenshot from the trailer • Captured in game" },
-      { src: "/images/space-marine-year2-2025/SPACE_MARINE_YEAR2_003.webp", tag: "SCENE 03", description: "Screenshot from the trailer • Captured in game" },
-      { src: "/images/space-marine-year2-2025/SPACE_MARINE_YEAR2_004.webp", tag: "SCENE 04", description: "Screenshot from the trailer • Captured in game" },
-      { src: "/images/space-marine-year2-2025/SPACE_MARINE_YEAR2_005.webp", tag: "SCENE 05", description: "Screenshot from the trailer • Captured in game" },
-      { src: "/images/space-marine-year2-2025/SPACE_MARINE_YEAR2_006.webp", tag: "SCENE 06", description: "Screenshot from the trailer • Captured in game" },
     ] },
 ];
 
